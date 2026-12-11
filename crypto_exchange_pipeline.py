@@ -11,7 +11,7 @@ from airflow.providers.google.cloud.transfers.gcs_to_bigquery import GCSToBigQue
 from airflow.providers.google.cloud.operators.bigquery import BigQueryCreateEmptyDatasetOperator, BigQueryCreateEmptyTableOperator
 
 GCP_PROJECT = "learn-airflow-428415"
-GCS_BUCKET = "crypto-exchange-pipeline-darshil"
+GCS_BUCKET = "crypto-exchange-pipeline-rakesh"
 GCS_RAW_DATA_PATH = "raw_data/crypto_raw_data"
 GCS_TRANSFORMED_PATH = "transformed_data/crypto_transformed_data"
 BIGQUERY_DATASET = "crypto_db"
